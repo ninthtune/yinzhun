@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2430"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="cl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eef2f5"/>
+      <stop offset="0.5" stop-color="#c8d2db"/>
+      <stop offset="1" stop-color="#8fa0ad"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+  <g stroke="#3fb68b" fill="none" stroke-linecap="round" opacity="0.55">
+    <path d="M212 372 a78 78 0 0 1 0 -72" stroke-width="10"/>
+    <path d="M184 390 a110 110 0 0 1 0 -108" stroke-width="10"/>
+  </g>
+  <g opacity="0.32" transform="rotate(-18 256 256)">
+    <path d="M220 336 V190 Q220 134 256 134 Q292 134 292 190 V336" fill="none" stroke="#3fb68b" stroke-width="26" stroke-linecap="round"/>
+    <path d="M256 336 V412" fill="none" stroke="#3fb68b" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="256" cy="420" r="10" fill="#3fb68b"/>
+  </g>
+  <g transform="rotate(-8 328 220)">
+    <path d="M306 92 L318 22 L338 22 L350 92 Z" fill="#26313d"/>
+    <rect x="309" y="64" width="38" height="10" rx="5" fill="#3fb68b"/>
+    <rect x="302" y="92" width="52" height="34" rx="8" fill="#26313d"/>
+    <rect x="302" y="103" width="52" height="6" fill="#3fb68b" opacity="0.55"/>
+    <rect x="312" y="126" width="32" height="180" rx="10" fill="url(#cl)"/>
+    <rect x="318" y="130" width="6" height="170" rx="3" fill="#ffffff" opacity="0.25"/>
+    <g fill="#8b98a5" stroke="#5c6873" stroke-width="2">
+      <rect x="302" y="158" width="8" height="34" rx="4"/>
+      <rect x="346" y="184" width="8" height="30" rx="4"/>
+      <rect x="302" y="228" width="8" height="30" rx="4"/>
+      <rect x="346" y="248" width="8" height="26" rx="4"/>
+      <circle cx="328" cy="150" r="7"/><circle cx="328" cy="172" r="7"/>
+      <circle cx="328" cy="194" r="7"/><circle cx="328" cy="216" r="7"/>
+      <circle cx="328" cy="238" r="7"/><circle cx="328" cy="260" r="7"/>
+      <circle cx="328" cy="282" r="7"/>
+    </g>
+    <rect x="318" y="330" width="20" height="10" rx="5" fill="#8b98a5"/>
+    <path d="M312 306 H344 L362 392 Q367 416 344 418 H312 Q290 416 294 392 Z" fill="url(#cl)"/>
+    <ellipse cx="328" cy="416" rx="33" ry="8" fill="#8b98a5"/>
+    <ellipse cx="328" cy="416" rx="20" ry="4.5" fill="#26313d" opacity="0.7"/>
+  </g>
+</svg>
